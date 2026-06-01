@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.wechat_models/
+
+# Generated assets — regenerate with generate_video.py
+*.mp4
+*.png
+
+# Per-recording outputs
+decoded/
+alignments/
+*.csv
+
+sample/*
+
+synced/*
+
+logs/
+plots/
+recordings/
+previews/
+decoded/

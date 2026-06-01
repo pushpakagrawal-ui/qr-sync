@@ -1,0 +1,4 @@
+qrcode[pil]>=8.0
+opencv-contrib-python>=4.8
+numpy>=1.26
+tqdm>=4.66
